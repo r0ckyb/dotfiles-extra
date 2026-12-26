@@ -11,7 +11,7 @@ function send_notification() {
 }
 
 # I use grep to find my microphone by its name
-microphone_id=$(pamixer --list-sources | grep "USB Audio Device Mono" | awk '{print $1}')
+microphone_id=$(pamixer --list-sources | grep "alsa_input.usb-USB_Microphone_USB_XLR_Dynamic_Microphone_2020_10_22-00.analog-stereo" | awk '{print $1}')
 function send_notification_mic() {
   volume=$(pamixer --source ${microphone_id} --get-volume)
   notify-send -u low -a "Change volume" -u low -r 9944 -h int:value:"$volume" -i $2 " Mic Volume $volume%" -t 1500

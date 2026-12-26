@@ -6,19 +6,9 @@
   "spacing": 4, // Gaps between modules (4px)
   "reload_style_on_change": true,
   // Choose the order of the modules
-  "modules-left": ["hyprland/workspaces", "sway/workspaces", "tray", "group/cpu_ram"],
-  "modules-center": ["custom/yt-music", "custom/spotify"],
-  "modules-right": ["group/hardware", "group/info"],
-
-  "group/info": {
-    "orientation": "horizontal",
-    "modules": ["hyprland/language", "sway/language", "clock"],
-  },
-
-  "group/hardware": {
-    "orientation": "horizontal",
-    "modules": ["disk", "custom/updates", "pulseaudio", "pulseaudio#microphone"],
-  },
+  "modules-left": ["hyprland/workspaces", "sway/workspaces", "tray"],
+  "modules-center": ["clock"],
+  "modules-right": ["group/cpu_ram", "disk", "custom/updates", "pulseaudio", "pulseaudio#microphone", "hyprland/language", "sway/language"],
 
   "group/cpu_ram": {
     "orientation": "horizontal",
@@ -27,8 +17,8 @@
 
   "disk": {
     "interval": 30,
-    "format": "   {free}",
-    "path": "/"
+    "format": "  {free}",
+    "path": "/home"
     },
 
   "custom/spotify": {
@@ -94,7 +84,7 @@
   },
   "clock": {
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
-    "format": "   {:%a %d  %H:%M}",
+    "format": "   {:%a %d    %H:%M}",
     "calendar": {
             "mode": "month",
             "mode-mon-col": 3,
@@ -115,11 +105,11 @@
         }
   },
   "cpu": {
-    "format": "   {usage}%",
+    "format": "  {usage}%",
     "tooltip": false,
   },
   "memory": {
-    "format": "   {}%",
+    "format": "  {}%",
     "format-alt": "   {used} GB",
   },
   "backlight": {
@@ -155,20 +145,20 @@
 
   "pulseaudio": {
     "scroll-step": 5, // %, can be a float
-    "format": "{icon} {volume}",
-    "format-bluetooth": "{volume} {icon} {format_source}",
-    "format-bluetooth-muted": " {icon} {format_source}",
+    "format": "{icon} {volume}%",
+    "format-bluetooth": "{icon} {volume} {format_source}",
+    "format-bluetooth-muted": "󰟎  {volume} {format_source}",
     "format-muted": " ",
     "format-source": " {volume}",
     "format-source-muted": " ",
     "format-icons": {
-      "headphone": " ",
+      "headphone": "󰋋 ",
       "hands-free": "",
       "headset": "",
       "phone": "",
       "portable": "",
       "car": "",
-      "default": ["", "  ", "   "],
+      "default": ["", " ", "  "],
     },
     "on-click": "pavucontrol",
     "on-scroll-up": "~/.local/scripts/changeVolume.sh up",
@@ -178,23 +168,17 @@
 
 
   "pulseaudio#microphone": {
-    "format": "{format_source} {source_volume}",
+    "format": "{format_source}",
     "rotate": 0,
-    "format-source": " ",
-    "format-source-muted": "   ",
+    "format-source": "",
+    "format-source-muted": "",
     "on-click": "pavucontrol -t 4",
-    // "on-click-middle": "pamixer --sou",
     "on-scroll-up": "~/.local/scripts/changeVolume.sh up microphone",
     "on-scroll-down": "~/.local/scripts/changeVolume.sh down microphone",
     "on-click-right": "~/.local/scripts/changeVolume.sh mute microphone",
     "tooltip-format": "{format_source} {source_desc} // {source_volume}%",
     "scroll-step": 5
 },
-
-  "custom/power": {
-    "format": "",
-    "on-click": "~/.local/scripts/rofiPowerMenu.sh",
-  },
 
   "custom/updates": {
     "format": "{}  {icon}",

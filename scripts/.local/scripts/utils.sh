@@ -55,7 +55,7 @@ screenshot_screen() {
 }
 
 lock_screen() {
-  if [[ "$XDG_CURRENT_DESKTOP" = "Sway" ]]; then
+  if [[ "$XDG_CURRENT_DESKTOP" = "sway:wlroots" ]]; then
     swaylock --indicator-idle-visible --indicator-radius 100 -F -k -l  -e -i ~/.cache/wallpaper.png
   elif [[ "$XDG_CURRENT_DESKTOP" = "Hyprland" ]]; then
     hyprlock

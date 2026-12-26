@@ -33,7 +33,7 @@
     origin = top-right
 
     # Offset from the origin
-    offset = 10x50
+    offset = (10, 50)
 
     # Scale factor. It is auto-detected if value is 0.
     scale = 0
@@ -214,7 +214,7 @@
     enable_recursive_icon_lookup = true
 
     # Set icon theme (only used for recursive icon lookup)
-    icon_theme = Adwaita
+    icon_theme = Tela-Circle-Purple
     # You can also set multiple icon themes, with the leftmost one being used first.
     # icon_theme = "Adwaita, breeze"
 
@@ -333,26 +333,26 @@
 [urgency_low]
     # IMPORTANT: colors have to be defined in quotation marks.
     # Otherwise the "#" and following would be interpreted as a comment.
-    background = "#1C1B1A"
-    foreground = "#FFFCF0"
-    frame_color = "#AD8301"
+    background = "#44475A"
+    foreground = "#cad3f5"
+    frame_color = "#c6a0f6"
     timeout = 10
     # Icon for notifications with low urgency, uncomment to enable
     default_icon = ~/.local/assets/bell.svg
 
 [urgency_normal]
-    background = "#1C1B1A"
-    foreground = "#FFFCF0"
-    frame_color = "#AD8301"
+    background = "#44475A"
+    foreground = "#cad3f5"
+    frame_color = "#c6a0f6"
     timeout = 10
     override_pause_level = 30
     # Icon for notifications with normal urgency, uncomment to enable
     default_icon = ~/.local/assets/bell.svg
 
 [urgency_critical]
-    background = "#1C1B1A"
-    foreground = "#FFFCF0"
-    frame_color = "#AF3029"
+    background = "#44475A"
+    foreground = "#cad3f5"
+    frame_color = "#ed8796"
     timeout = 0
     override_pause_level = 60
     # Icon for notifications with critical urgency, uncomment to enable

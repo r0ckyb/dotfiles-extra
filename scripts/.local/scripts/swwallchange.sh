@@ -17,7 +17,7 @@ fi
 
 setWallpaper() {
   # $1 - path to wallpaper
-  swww img --transition-duration 2 --transition-fps 60 --transition-type any "${1}"
+  awww img --transition-duration 2 --transition-fps 60 --transition-type any "${1}"
 }
 
 cacheWallpaper() {

@@ -1,4 +1,8 @@
-@import url("./themes/Flexoki.css");
+@import url("./themes/Catppuccin-Macchiato.css");
+
+/* @define-color bg #2D2A2E; */
+/* @define-color fg #FCFCFA; */
+/* @define-color wp-fg-active #A9DC76; */
 
 * {
   font-size: 16px;
@@ -21,7 +25,7 @@ window#waybar {
 #workspaces button {
   /* transition: 0.3s all; */
   min-width: 0;
-  padding: 0 12px;
+  padding: 0 6px;
   margin: 0px 0px;
   border-radius: 0px;
   color: @fg;
@@ -29,40 +33,19 @@ window#waybar {
 }
 
 #workspaces button.focused {
-  background-color: @wp-bg-active;
+  background-color: transparent;
   color: @wp-fg-active;
 }
 
 #workspaces button.active {
-  background-color: @wp-bg-active;
-  color: @wp-fg-active;
+  background-color: transparent;
+  color: @wp-bg-active;
 }
 
-#hardware,
-#power,
-#info,
-#window,
-#tray,
-#cpu_ram,
-#custom-spotify {
-  padding: 0px 6px;
-  border-radius: 0px;
+.modules-right * {
+  margin: 0 6px;
 }
 
-#cpu,
-#memory,
-#clock,
-#network,
-#backlight,
-#pulseaudio,
-#custom-updates,
-#custom-spotify,
-#tray,
-#window,
-#language {
-  padding: 0 7px;
-}
-
-#custom-power {
-  padding: 0 8px 0 12px;
+#tray {
+  margin: 0 8px;
 }

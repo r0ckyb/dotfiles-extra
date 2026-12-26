@@ -1,9 +1,9 @@
 * {
-  base: #1C1B1A;
-  bg: #1C1B1A;
+  base: rgb(40, 39, 38);
+  bg: rgb(40, 39, 38);
   text: #FFFCF0;
   prompt-text: @text;
-  border: #AD8301;
-  bg-selected: #343331;
+  border: rgb(139, 126, 200);
+  bg-selected: hsl(251, 40%, 64%);
   text-selected: @text;
 }

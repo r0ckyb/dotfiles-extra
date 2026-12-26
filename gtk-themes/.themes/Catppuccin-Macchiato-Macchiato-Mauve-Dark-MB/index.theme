@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Catppuccin-Macchiato-Macchiato-Mauve-Dark
+Comment=A Flat Gtk+ theme based on Elegant Design
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Catppuccin-Macchiato-Macchiato-Mauve-Dark
+MetacityTheme=Catppuccin-Macchiato-Macchiato-Mauve-Dark
+IconTheme=Tela-circle-Dark
+CursorTheme=Catppuccin-Macchiato-cursors
+ButtonLayout=close,minimize,maximize:menu
